@@ -14,7 +14,7 @@ You can use our Wiki to help you with understanding the structure and functions 
 
 Once you are familiar with CLUS, if you have find any errors with the code, please submit them via the github  ["Issues"](https://github.com/bcgov/clus/issues) tab.
 
-For more information on working with the CLUS team to use the CLUS model for a forest management problem, please don't hesitate to contact Tyler Muhly (tyler.muhly@gov.bc.ca), Acting Team Lead, Strategic Analysis, Forest Analysis and Inventory Branch, Office of the Chief Forester, Ministry of Forests, Lands, Natural Resource Operations and Rural Development.  
+For more information on working with the CLUS team to use the CLUS model for a forest management problem, please don't hesitate to contact [Tyler Muhly](tyler.muhly@gov.bc.ca), Acting Team Lead, Strategic Analysis, Forest Analysis and Inventory Branch, Office of the Chief Forester, Ministry of Forests, Lands, Natural Resource Operations and Rural Development.  
 
 ## Core Team
 Tyler Muhly, Team Lead, Strategic Analysis, Forest Analysis and Inventory Branch, Office of the Chief Forester, Ministry of Forests, Lands, Natural Resource Operations and Rural Development
