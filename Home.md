@@ -1,7 +1,7 @@
 # Welcome to the Caribou and Land Use Simulator wiki!
-To use this wiki, please click on a topic listed in the sidebar to take you to the page describing that topic. We recommend that new users follow the numerical order of the topics.
+To use this wiki, please click on a topic listed in the sidebar to take you to the page describing that topic. We recommend that new users wanting to understand the structure and function of the Caribou and Land Use Simulator (CLUS)f ollow the numerical order of the topics.
 
-Below is a brief description of the Caribou and Land Use Simulator (CLUS).
+Below is a brief description of CLUS.
 
 ## Caribou and Land Use Simulator Description and Usage
 CLUS is a spatial, large-scale analytical model for simulating forest harvest and it's potential influence on other forest values (e.g., wildlife habitat). It was first designed to support the government of British Columbia's caribou recovery program, by providing a tool to spatially estimate future forestry and caribou habitat conditions under hypothetical, alternative forest management regimes. It has since been and will continue to be expanded and developed to examine other forest values. 
