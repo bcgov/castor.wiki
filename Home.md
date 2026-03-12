@@ -8,4 +8,4 @@ We recommend that new users wanting to understand the structure and function of 
 * For a directory of the Castor programming code (and description of how Castor interfaces with GitHub), see the [Castor Directory](https://github.com/bcgov/castor/wiki/3.--The-Castor-GitHub-Directory)
 * For an overview of data used in Castor, see the [Castor data](https://github.com/bcgov/castor/wiki/5.-Castor-Data)
 * For a detailed description of the components (modules, functions and parameters) of the Castor model, see [Castor Modules, Functions and Parameters](https://github.com/bcgov/castor/wiki/4.-Castor-Modules,-Functions-and-Parameters)
-* For a description of the web applications used with Castor, see [web applications](https://github.com/bcgov/castor/wiki/5.-Web-Applications)
+* For a description of the web applications used with Castor, see [Web Applications](https://github.com/bcgov/castor/wiki/5.-Web-Applications) (Note: this functionality is currently unavailable)
